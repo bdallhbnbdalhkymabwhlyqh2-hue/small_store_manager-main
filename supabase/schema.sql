@@ -1,0 +1,7 @@
+-- DEPRECATED: do not apply this file directly. It was the former single-store
+-- schema and is intentionally no longer a deployment entry point.
+--
+-- The repeatable Supabase CLI source of truth is supabase/migrations/. The first
+-- migration preserves the historical baseline; the following migrations add
+-- tenant isolation and replace the shared-user policies/RPC access. Apply and
+-- test the complete sequence only with the local Supabase stack.
